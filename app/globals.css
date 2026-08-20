@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #f1f4ec;
+  --paper-raised: #ffffff;
+  --ink: #1b2420;
+  --ink-soft: #4c5850;
+  --pine: #24463a;
+  --pine-deep: #173026;
+  --caspian: #1e6e77;
+  --caspian-soft: #e4eeee;
+  --clay: #a6572e;
+  --line: #d8decb;
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-paper-raised: var(--paper-raised);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-pine: var(--pine);
+  --color-pine-deep: var(--pine-deep);
+  --color-caspian: var(--caspian);
+  --color-caspian-soft: var(--caspian-soft);
+  --color-clay: var(--clay);
+  --color-line: var(--line);
+  --font-display: "Vazirmatn", Tahoma, sans-serif;
+  --font-sans: "Vazirmatn", Tahoma, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Vazirmatn", Tahoma, sans-serif;
+}
+
+::selection {
+  background: var(--caspian);
+  color: var(--paper);
+}
