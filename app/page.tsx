@@ -247,7 +247,7 @@ export default function Home() {
       <footer className="border-t border-line">
         <div className="max-w-4xl mx-auto px-6 py-4 text-xs text-ink-soft leading-relaxed">
           داده‌ها مستقیماً و زنده  واکشی می‌شوند. استفاده از این ابزار طبق
-          قوانین و ToS شیپور مسئولیت شماست.
+          قوانین و ToS //// مسئولیت شماست.
         </div>
       </footer>
     </div>
