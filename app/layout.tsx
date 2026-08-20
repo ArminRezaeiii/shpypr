@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "استخراج آگهی‌های املاک ساری | شیپور",
+  title: "استخراج آگهی‌های املاک ساری |ر",
   description:
-    "استخراج آگهی‌های املاک ساری از شیپور در یک بازه‌ی زمانی دلخواه، بدون آگهی‌های مشاوران.",
+    "استخراج آگهی‌های املاک ساری از  در یک بازه‌ی زمانی دلخواه، بدون آگهی‌های مشاوران.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
