@@ -107,7 +107,7 @@ export default function Home() {
           </h1>
           <p className="mt-2 text-paper/80 leading-loose max-w-2xl">
             یک بازه‌ی زمانی انتخاب کنید تا فقط آگهی‌های ثبت‌شده در همان بازه از دسته‌ی
-            املاک ساری در شیپور استخراج شوند؛ آگهی‌های ثبت‌شده توسط مشاوران املاک به‌صورت
+            املاک ساری استخراج شوند؛ آگهی‌های ثبت‌شده توسط مشاوران املاک به‌صورت
             خودکار کنار گذاشته می‌شوند.
           </p>
         </div>
@@ -246,7 +246,7 @@ export default function Home() {
 
       <footer className="border-t border-line">
         <div className="max-w-4xl mx-auto px-6 py-4 text-xs text-ink-soft leading-relaxed">
-          داده‌ها مستقیماً و زنده از شیپور واکشی می‌شوند. استفاده از این ابزار طبق
+          داده‌ها مستقیماً و زنده  واکشی می‌شوند. استفاده از این ابزار طبق
           قوانین و ToS شیپور مسئولیت شماست.
         </div>
       </footer>
